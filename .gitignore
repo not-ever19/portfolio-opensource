@@ -1,0 +1,13 @@
+#berkas sistem dan editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+#berkas sementara dan log
+*.log
+*.tmp
+#rahasia dan lingkungan lokal
+.env
+*.pem
