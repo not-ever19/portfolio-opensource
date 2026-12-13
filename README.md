@@ -17,3 +17,7 @@ transparan, dapat diaudit, dan menghemat biaya lisensi bagi instansi pendidikan.
 - Git dan GitHub
 - Basis data MariaDB/MySQL
 - Target: berkontribusi pada proyek open source melalui issue dan pull request
+ 
+## Kontak
+- Email: arsyadroihan@gmail.com
+- GitHub: Notever19
