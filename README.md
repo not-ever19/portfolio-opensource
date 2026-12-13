@@ -11,3 +11,9 @@ Repositori portofolio mata kuliah Open Source (SI52, UINSI Samarinda).
 Saya tertarik memanfaatkan perangkat lunak open source untuk sistem informasi,
 seperti pengelolaan basis data, aplikasi web, dan dokumentasi sistem, karena kodenya
 transparan, dapat diaudit, dan menghemat biaya lisensi bagi instansi pendidikan.
+ 
+## Keterampilan dan Target Belajar
+- Dasar Linux CLI
+- Git dan GitHub
+- Basis data MariaDB/MySQL
+- Target: berkontribusi pada proyek open source melalui issue dan pull request
