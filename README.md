@@ -21,3 +21,6 @@ transparan, dapat diaudit, dan menghemat biaya lisensi bagi instansi pendidikan.
 ## Kontak
 - Email: arsyadroihan@gmail.com
 - GitHub: Notever19
+ 
+## Dokumen Lain
+- Jadwal kuliah tersedia pada berkas jadwal.md
